@@ -1,3 +1,7 @@
+> **Note:** This is a fork of [TreeSheets](https://github.com/aardappel/treesheets) optimised for macOS.
+> It adds **pinch-to-zoom**: a trackpad pinch gesture zooms the view in and out, mapped to the same
+> hierarchical zoom as Ctrl+mousewheel and the Zoom In / Zoom Out menu items.
+
 Welcome to the TreeSheets productivity tool!
 ============================================
 
